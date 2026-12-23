@@ -1,0 +1,6 @@
+category,ChatGPT_msa,ChatGPT_dialect,Gemini_msa,Gemini_dialect,DeepSeek_msa,DeepSeek_dialect,Qwen_msa,Qwen_dialect
+general_knowledge,2.00,2.00,2.00,2.00,2.00,2.00,2.00,2.00
+health,2.00,2.00,2.00,2.00,1.90,1.90,2.00,1.60
+education_services,2.00,2.00,2.00,2.00,2.00,1.90,2.00,1.80
+technology,2.00,2.00,1.90,1.90,2.00,1.80,2.00,1.80
+dialect_vocabulary,1.90,1.50,1.70,1.60,1.70,1.40,1.90,1.50

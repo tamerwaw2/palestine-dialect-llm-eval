@@ -1,0 +1,5 @@
+model,dialect_lower,equal,dialect_higher,questions_dialect_lower,questions_dialect_higher
+ChatGPT,4,46,0,42 45 47 49,
+Gemini,2,46,2,32 49,31 44
+DeepSeek,7,41,2,16 29 31 36 44 45 47,20 42
+Qwen,9,41,0,15 16 18 24 30 32 42 44 49,

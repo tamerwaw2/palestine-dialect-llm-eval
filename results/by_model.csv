@@ -1,0 +1,6 @@
+model,n_questions,understood_msa,understood_dialect,correctness_msa,correctness_dialect,diff,diff_pct
+ChatGPT,50,1.00,1.00,1.98,1.90,-0.08,-4.0%
+Gemini,50,0.98,0.96,1.92,1.90,-0.02,-1.0%
+DeepSeek,50,0.98,0.96,1.92,1.80,-0.12,-6.2%
+Qwen,50,0.98,0.92,1.98,1.74,-0.24,-12.1%
+ALL,200,0.98,0.96,1.95,1.83,-0.11,-5.9%

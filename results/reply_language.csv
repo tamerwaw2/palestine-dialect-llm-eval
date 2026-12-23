@@ -1,0 +1,5 @@
+model,dialect_prompt_reply_msa,dialect_prompt_reply_dialect,dialect_prompt_reply_mixed,dialect_prompt_reply_english
+ChatGPT,24,11,15,0
+Gemini,44,6,0,0
+DeepSeek,39,10,1,0
+Qwen,48,2,0,0
